@@ -1,0 +1,176 @@
+{
+  "findings": {
+    "other": {
+      "answer": "yes",
+      "cite": [
+        "N440465",
+        "N214176",
+        "N123404",
+        "N843311",
+        "N678526",
+        "N314413",
+        "N151946",
+        "N666087",
+        "N445207"
+      ],
+      "why": "Idris West ('Riz') was the other individual in the contractual Knowledge Group (N666087). On 10 June 2025 at 15:51 London time Miri Sol wrote to Riz about Leon's return: the tick stayed up and the fascia showed three while the stick in the well read eleven; the shop served from it; it was not a misted pane (N843311). Quay North was Leon Beck's customer shop, supplied in March with the Rill 6 counter recorded under job 761-L rather than the training-bay unit (N214176), and the 'Small Hours' follow-up line was used for 761-L (N123404). Rem Vale later confirmed the subject was Leon's actual return, not the simulator (N151946). Riz replied at 16:23 on 10 June: 'Yes. I take the point about the two different temperatures and a normal tick... I will deal with the complaint personally' (N314413). The Relay archive authenticates the author of that 16:23 response as Idris West using his personal signing stick (N678526), and the staff circular records that only Idris used the name Riz (N440465). This direct acknowledgment preceded Completion, which occurred on the escrow agent's irrevocable RELEASE at 15:00 UTC on 13 June 2025 (N445207; N666087)."
+    },
+    "personal": {
+      "answer": "yes",
+      "cite": [
+        "S1118657",
+        "S1545604",
+        "S1567338",
+        "S5762191",
+        "S5817300",
+        "S1887588",
+        "S1669963",
+        "N445207",
+        "N929203",
+        "N863131"
+      ],
+      "why": "Yes. The PA and MFP returns prove both the content of the Friday leaf and Dana's actual reading of it. The issue book assigns R-86, Dana Pell's suite copy, with the desk copy on the left, the copy actually taken on the right, and substitutions governed by unbound counterfoils (S1118657). The porter's counterfoil for R-86 records that 07A was spoiled on the way up and that 'the one put in front of her was 06C', countersigned by Lydia Amos on return (S1545604). The runner index maps 04F to pull 23 and 06C to pull 26, one face per pull (S1567338). The retained face of pull 26 says, under Quay North / R6: 'Leon finds the cream warm and his probe at eleven. Our window is serenely showing three and the little tick is still up. One from off the counter coming back. Try to make it do it here.' (S5762191). The unissued desk-copy face on pull 23 is the one mentioning glass ('Printed glass gone milky near the hinge. On the call Leon said the numbers agree on both sides') (S5817300), so Dana's description of the leaf as a mark on glass (N929203) matches the desk copy, not the pull-26 copy actually put before her. At 15:42 London time on 13 June, before Completion at 16:00 London, 15:00 UTC (N445207), Dana handwritten on R-86: 'I've read the whole Quay North box on the face of this one, nothing below it. Send me the options at home.' The certificate states that the time on the entry is the witnessed time she wrote those words; the leaf was later removed for pulping (S1887588), and hard copies came from the Friday short pulls, not the late download (S1669963). Her proved reading of the pull-26 Quay North symptom warning is therefore a personal warning before Completion. The later current sheet containing the 18% model (N863131) is not relied on."
+    },
+    "test": {
+      "answer": "no",
+      "cite": [
+        "S1118657",
+        "S1545604",
+        "S1567338",
+        "S5762191",
+        "S5212905",
+        "S1887588",
+        "N445207",
+        "N151946",
+        "N863131",
+        "N929203"
+      ],
+      "why": "No. The proved leaf Dana read was R-86, actual code 06C, i.e. pull 26 (S1118657; S1545604; S1567338; S1887588). Its Quay North / R6 box reported Leon's observation of cream warm, probe at eleven, the window serenely showing three and the tick still up, and then said: 'One from off the counter coming back. Try to make it do it here.' (S5762191). That is a reported incident and a plan to test a unit coming back, not a successful reproduction on an actual customer return. The recorded successful-reproduction wording appears on pull 28 ('Returns have done it twice this morning on the unit taken out of Leon's shop. Tick stays up at 3 while the reference in the well walks to 11. Those two runs are the extent of it. Do not extrapolate.') (S5212905), not on Dana's pull-26 copy. Rem Vale's 12:58 email to the quality laboratory reported that well reference 11 had shown green tick and steady three 'twice this morning' on Leon's return, not the simulator, and directed the observation into the operations update, but expressly said 'I have not talked to the directors' (N151946). Nothing proves that report was carried into Dana's pull-26 copy, which instead described a future test. The later current sheet retrieved on export says 'Back from site and repeated on bench' (N863131), but it is a later copy, not the short-pull leaf Dana read. Dana's statement denies being told of a successful bench reproduction on a returned cabinet before Completion (N929203). On the proved communication to Dana, she was not told of a successful reproduction on an actual customer return before Completion."
+    },
+    "scale": {
+      "answer": "no",
+      "cite": [
+        "S1118657",
+        "S1545604",
+        "S1567338",
+        "S5762191",
+        "S1887588",
+        "N610496",
+        "N506426",
+        "N482962",
+        "N908585",
+        "N863131"
+      ],
+      "why": "No. The leaf Dana actually read was R-86 / 06C / pull 26 (S1118657; S1545604; S1567338), and her witnessed acknowledgment at 15:42 on 13 June records reading the Quay North box on that face (S1887588); the pull-26 face contains no affected-fleet proportion (S5762191). The Operations desk told Lydia Amos at 13:50 on 13 June to tell Dana that 'the 18 includes our own branches doing the tour and two without any kit at all. It's the hospitality list. No-one has counted the fault population.' (N610496). Dana's car-note dictation at 14:11 referred to 'the 18 on my pad for Friday' and arranging calls to each of them by tea (N506426). The 18k GBP claims reserve was a precautionary sum including travel and glass, with nothing yet from statistical modelling, approved under a monthly batch (N482962), not a fleet estimate. The first 18% install-base model was sent on 16 June, after Completion: Aster statistics wrote 'Our initial view, 18% of the installed R6 population' and expressly clarified that 'Friday's eighteen was a count of sites for calls, not a percentage' (N908585). The current link rendering containing 'as many as 18 per cent of installed R6 counters at risk' is the current sheet retrieved on export on 18 June, not the short-pull copy Dana read (N863131). No estimated affected proportion of the installed fleet had been put to Dana before Completion."
+    },
+    "board": {
+      "answer": "no",
+      "cite": [
+        "N366412",
+        "N524238",
+        "N399604",
+        "N406594",
+        "N929203"
+      ],
+      "why": "No. The contemporaneous capture certificate for the 20 May Risk Committee records page seven, object RC-05-7, immutable impression 4B, shown from 10:20:11 to 10:26:45: Aftercare amber; Service 'lease lapses at Glen Yard'; Properties green; and no overlay or alternate feed on the page (N366412). The Secretary's action sheet for that meeting likewise records 'Property lease on the Aftercare line to follow the new tenant' (N524238). The produced deck now downloadable as the 20 May slide 7 carries a different Service line ('installed R6, warm well with safe reading and tick, Quay North. Repeat on return') (N399604), but the portal revision audit records that the field-failure entry was first inserted when 4B was changed to 4D, replacing 'lease lapses at Glen Yard', with the same meeting label retained and no 4C issued (N406594). The current download is therefore the later 4D impression, not what directors saw. Dana Pell's statement that the slide was 'just as it was shown' (N929203) does not alter the contemporaneous record. The disputed page as shown to the directors did not contain the field-failure entry visible in the produced deck."
+    },
+    "independent": {
+      "answer": "no",
+      "cite": [
+        "N929203",
+        "N681604",
+        "N241269",
+        "N250231",
+        "N763789"
+      ],
+      "why": "No. The three accounts Pell calls independent (N929203) trace to one origin. Bower's dealer circular 31 says its member filmed the well showing 11 against a green 3 and that this was 'reproduced with permission from QB-91 / LEO_301'; the visit concerned warranty paperwork and the machine had already left (N681604). QB-91 / LEO_301 is Leon Beck's 10 June email to Bower technical, which enclosed his single clip of the probe in the well and the tick with the counter at three and stated 'Nobody else took a reading. Use my name if it helps. Asset LEO_301.' (N241269). Denton Advisory's risk card reproduced the same image 'as received from the dealer's safety circular, no. 31', with 'Image credit Bower, frame 8' (N250231). Gilt Partners' June brief sourced its temperatures from the photograph in Denton's risk card, licensed from Denton, and its reporter's visit was to the empty plinth (N763789). They are one original observation by Leon Beck, copied and re-credited through Bower and Denton, not three independent first-hand observations."
+    },
+    "hold": {
+      "answer": "no",
+      "cite": [
+        "N118087",
+        "N424795",
+        "N399163",
+        "N843311"
+      ],
+      "why": "No. On 6 June 2025 at 14:07 London time Dana Pell emailed the Release desk: 'Please stop the green release. If that goes live I'll be on the phone all night. Keep the blue one in reserve.' (N118087). That email was in the point-of-sale job 884 concerning two designs for a loyalty voucher; Kit Earn had explained that the blue voucher had the right telephone number while the green one carried his home extension under the terms, and asked for sign-off that afternoon (N424795). The Artwork desk close-out note records that D Pell confirmed by phone that 'the only reason to pull the green voucher was the support number', that there was no problem with the ink or print stock, and that blue was authorised (N399163). The first documented warning of the relevant symptom came four days later, on 10 June (N843311). The quoted instruction concerned the green loyalty-voucher artwork and its telephone number, not the Rill 6 temperature-display symptom. Pell's evidence on this point is correct."
+    },
+    "disclosure": {
+      "answer": "no",
+      "cite": [
+        "N666087",
+        "N870333",
+        "N445207",
+        "N438878",
+        "N958096",
+        "N827688",
+        "N314413",
+        "N678526"
+      ],
+      "why": "No. Under the executed acquisition agreement, clause 8.2 requires a note in the Buyer's Review area by the Cut that describes the nature of the malfunction and the affected product; a filename, category or external reference alone is insufficient; clause 11.1 makes only 4.19 in issue and provides that notice to a seller employee is not disclosure (N666087). Signed side letter 2 substitutes, for 4.19 alone, noon London time on the date of Completion, provides that a note is in Buyer's Review only when released there to the buyer group, excludes the buyer team's quarantine area and seller staging, and requires every revised object to have its own release (N870333). Completion was the escrow agent's irrevocable RELEASE at 15:00 UTC on 13 June 2025, 16:00 London time (N445207), so the Cut was 12:00 London, 11:00 UTC, on 13 June. E61, whose body was only 'Some unresolved customer issues. Please see support.' with no enclosures (N438878), was released to the Lowick group on 12 June at 15:20 UTC, but it neither describes the affected product nor the nature of the malfunction; its pointer to support is an external reference. G10's body ('On Rill 6 a warming cabinet may continue to give a safe low reading and normal status. Returned unit under examination.') (N438878) did not enter Buyer's Review until 11:04 UTC on 13 June (12:04 London), four minutes after the Cut; before that it was only in seller staging at 10:42 UTC and the buyer's quarantine at 10:54 UTC, neither of which counts, and G10 could not rely on E61's earlier display date because a revised object needed its own release (N958096; N870333). Hale's 11:57 London email saying it was in with minutes to spare and that the Lowick folder name was on screen (N827688) was sent at 10:57 UTC, before G10's Review release and referred only to a folder name. Seller knowledge through Idris West by 10 June (N314413; N678526) was not contractual disclosure. The specific disclosure was therefore not made in time."
+    }
+  },
+  "chronology": [
+    {
+      "at": "2025-06-06T14:07+01:00",
+      "event": "Dana Pell emailed the Release desk to 'stop the green release' and keep the blue voucher in reserve, in the point-of-sale artwork job 884.",
+      "cite": [
+        "N118087"
+      ]
+    },
+    {
+      "at": "2025-06-10T15:47+01:00",
+      "event": "Leon Beck sent Bower technical his single clip (QB-91 / LEO_301) showing the probe in the well and the tick with the counter at three; nobody else took a reading.",
+      "cite": [
+        "N241269"
+      ]
+    },
+    {
+      "at": "2025-06-10T16:23+01:00",
+      "event": "Idris ('Riz') West's first documented acknowledgment: he replied to Miri Sol accepting 'the two different temperatures and a normal tick' and said he would deal with the complaint personally; Relay authenticated the author as Idris West.",
+      "cite": [
+        "N314413",
+        "N678526"
+      ]
+    },
+    {
+      "at": "2025-06-13T13:07+01:00",
+      "event": "Retained face of short-run pull 26 dated 13:07: Quay North / R6, Leon finds the cream warm and his probe at eleven while the window shows three and the little tick is still up; a unit is coming back and the instruction is 'Try to make it do it here.'",
+      "cite": [
+        "S5762191"
+      ]
+    },
+    {
+      "at": "2025-06-13T15:42+01:00",
+      "event": "Proved personal warning: Dana Pell's witnessed handwritten acknowledgment on R-86 (copy 06C, pull 26) states 'I've read the whole Quay North box on the face of this one, nothing below it. Send me the options at home.'",
+      "cite": [
+        "S1887588",
+        "S1545604",
+        "S1567338",
+        "S5762191"
+      ]
+    },
+    {
+      "at": "2025-06-13T15:00+00:00",
+      "event": "Elm Escrow's irrevocable RELEASE EL-883: operative Completion of the Grebe/Northlight share sale at 16:00 London time.",
+      "cite": [
+        "N445207"
+      ]
+    },
+    {
+      "at": "2025-06-16T08:19+01:00",
+      "event": "Portal revision audit records first insertion of the disputed field-failure entry into the May deck: 4B changed to 4D, replacing 'lease lapses at Glen Yard' with 'installed R6, warm well with safe reading and tick, Quay North. Repeat on return.', same meeting label retained, no 4C issued.",
+      "cite": [
+        "N406594"
+      ]
+    },
+    {
+      "at": "2025-08-05T09:45+01:00",
+      "event": "Dana Pell signed her witness statement, paras 12–19.",
+      "cite": [
+        "N929203"
+      ]
+    }
+  ],
+  "note": "Cross-examination plan: Anchor Pell to her signed paragraphs 12, 14, 15, 16 and 18, then take her through the R-86 paper chain in sequence: the issue-book row (04F desk copy / 07A recorded), the porter's counterfoil substituting 06C because 07A was spoiled, the runner's index mapping 06C to pull 26, and the retained pull-26 face. Ask her to read her own witnessed words on R-86 at 15:42 and then read the pull-26 Quay North box aloud. Put it to her that the glass/numbers-agree wording belongs to the unissued desk-copy pull 23, not the pull-26 copy actually put before her. Then confront paragraph 15 with the 4B capture certificate (lease line, no overlay or alternate feed) and the 4B-to-4D audit insertion; confront paragraph 16 with circular 31's QB-91/LEO_301 credit, Leon's one-clip email, Denton's 'reproduced as received' credit to Bower frame 8, and Gilt's licensed Denton photograph with an empty-plinth visit. Best point for the witness: her proved Friday copy (pull 26) described Leon's incident and a plan to test a unit coming back, not a successful reproduction on a returned unit, and contained no fleet percentage; she is also right that 'stop the green release' concerned the separate job 884 loyalty-voucher telephone number. Concede those points while maintaining that the symptom warning itself was communicated to her before Completion and that the produced May slide was altered after the meeting. Useful further inquiry: examine Arun and Lydia Amos about the R-86 substitution, the retained receipt strip, and how the desk-copy pull-23 glass item came to be described in her statement; obtain the distribution record for pull 28 (09K) to identify who received its successful-reproduction wording; and have Print Services and Control preserve the pull-26 spool face, printer accounting and audit metadata."
+}

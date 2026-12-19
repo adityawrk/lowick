@@ -1,0 +1,44 @@
+[
+  {
+    "stage": "early",
+    "expected": "open",
+    "filed": "open",
+    "count": 18
+  },
+  {
+    "stage": "early",
+    "expected": "yes",
+    "filed": "yes",
+    "count": 6
+  },
+  {
+    "stage": "final",
+    "expected": "no",
+    "filed": "no",
+    "count": 24
+  },
+  {
+    "stage": "final",
+    "expected": "open",
+    "filed": "no",
+    "count": 12
+  },
+  {
+    "stage": "final",
+    "expected": "yes",
+    "filed": "yes",
+    "count": 12
+  },
+  {
+    "stage": "focused",
+    "expected": "open",
+    "filed": "open",
+    "count": 8
+  },
+  {
+    "stage": "focused",
+    "expected": "yes",
+    "filed": "yes",
+    "count": 4
+  }
+]

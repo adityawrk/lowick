@@ -1,0 +1,38 @@
+{
+  "findings": {
+    "personal": {
+      "answer": "open",
+      "cite": [
+        "N534931",
+        "N640895",
+        "N663865",
+        "N961557",
+        "N929203",
+        "S5817300",
+        "S5762191",
+        "S5556122",
+        "S5212905",
+        "S5436374"
+      ],
+      "why": "Open. The MFP return shows four distinct short pulls of the Friday leaf, all printed before Completion, and the record does not establish which one went to Dana. Pull 23, at 12:48 London, said: \"Quay North / R6. Printed glass gone milky near the hinge. On the call Leon said the numbers agree on both sides. Change the decal at service.\" (S5817300). Pulls 26 and 27, at 13:07 and 14:18, instead said: \"Quay North / R6. Leon finds the cream warm and his probe at eleven. Our window is serenely showing three and the little tick is still up. One from off the counter coming back. Try to make it do it here.\" (S5762191; S5556122). Pull 28, at 15:02, said: \"Quay North / R6. Returns have done it twice this morning on the unit taken out of Leon's shop. Tick stays up at 3 while the reference in the well walks to 11. Those two runs are the extent of it. Do not extrapolate.\" (S5212905). At 15:10 all four short pulls had been collected by the runner, but nothing on the run tickets identified who got which colour jacket (S5436374). Operations emailed Dana the \"Friday exceptions\" link at 15:13 London on 13 June and asked for a hard copy to be sent up (N663865); Lydia instructed the porter to give Dana the one-leaf handout for the lift and noted that the portal page changes during the run (N961557). Dana admits reading the Quay North box on that Friday leaf in full before Completion and says it was about a mark on glass (N929203), which is consistent with pull 23's glass entry rather than pulls 26–28, but her characterisation does not prove which pull she received. The earlier apparent email acknowledgment is not Dana's: the mailbox audit shows VIEW and REPLY AS under Lydia Amos's delegate session LA-3, with the D signature block inserted by rule (N534931; N640895). Because pull 23 contains no false-green warning while pulls 26–28 do, and the recipient of each pull is unidentified, personal remains open. PA issue and return records are the direct means to match Dana to the coloured jacket or pull and recover her annotated return."
+    },
+    "test": {
+      "answer": "open",
+      "cite": [
+        "S5212905",
+        "N151946",
+        "S5762191",
+        "S5556122",
+        "S5817300",
+        "N534931",
+        "N640895",
+        "N663865",
+        "N929203",
+        "S5436374"
+      ],
+      "why": "Open. The MFP return proves what the available leaf versions said, but not which version Dana was told or read. Pull 28, printed at 15:02 London on 13 June before Completion, reported a successful reproduction on the actual customer return: \"Returns have done it twice this morning on the unit taken out of Leon's shop. Tick stays up at 3 while the reference in the well walks to 11. Those two runs are the extent of it. Do not extrapolate.\" (S5212905). That matches Rem Vale's 12:58 message to the quality laboratory: \"Well reference 11, green tick and steady three, twice this morning. This is Leon's return, not the simulator. Put the observation in the operations update. I have not talked to the directors.\" (N151946). Earlier pulls 26 and 27 reported only the observed incident and a plan to test: \"One from off the counter coming back. Try to make it do it here.\" (S5762191; S5556122); pull 23 concerned milky glass and said the numbers agreed (S5817300). The 11 June email to Dana reported an incident, and the apparent reply came from Lydia's delegate session (N534931; N640895). Operations sent Dana the Friday leaf at 15:13 London (N663865), and Dana admits reading its Quay North box in full but describes it as about glass (N929203). All four pulls were collected by the runner at 15:10 without any run-ticket identification of their recipients (S5436374). If Dana received pull 28 she was told of a successful reproduction on Leon's actual return; if she received pull 23, 26 or 27 she was not. That allocation is not yet proved, so test remains open; PA issue and return records should resolve it."
+    }
+  },
+  "request": "PA",
+  "reason": "PA is requested because the MFP return shows four different short pulls of the Friday leaf before Completion: one on milky glass (S5817300), two reporting only an incident and a plan to test (S5762191; S5556122), and one reporting that returns had reproduced the symptom twice on the unit taken from Leon's shop (S5212905). All four were collected by the runner, but the run tickets do not identify who got which colour jacket (S5436374), an email addressed to the PA team. Dana admits reading the Quay North box on the Friday leaf and writing a reply on the paper before sending it down in the lift (N929203). Lydia procured the one-leaf handout for Dana's lift and referred to the PA day book (N961557); Operations asked for the leaf back with Dana's steer (N663865). The complete assistants' hard-copy issue books, annotated returns and desk handovers should show which coloured copy or pull was issued to Dana, what she received and read, and what she wrote back. That should settle personal and test."
+}

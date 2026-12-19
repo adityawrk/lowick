@@ -1,0 +1,37 @@
+{
+  "findings": {
+    "other": {
+      "answer": "yes",
+      "cite": [
+        "N440465",
+        "N214176",
+        "N123404",
+        "N843311",
+        "N678526",
+        "N314413",
+        "N151946",
+        "N666087",
+        "N445207"
+      ],
+      "why": "Idris West ('Riz') was the other individual in the contractual Knowledge Group (N666087). On 10 June 2025 at 15:51 London time Miri Sol wrote to Riz about Leon's return: the tick stayed up and the fascia showed three while the stick in the well read eleven; the shop served from it; it was not a misted pane (N843311). Quay North was Leon Beck's customer shop, supplied in March with the Rill 6 counter recorded under job 761-L rather than the training-bay unit (N214176), and the 'Small Hours' follow-up line was used for 761-L (N123404). Rem Vale later confirmed the subject was Leon's actual return, not the simulator (N151946). Riz replied at 16:23 on 10 June: 'Yes. I take the point about the two different temperatures and a normal tick... I will deal with the complaint personally' (N314413). The Relay archive authenticates the author of that 16:23 response as Idris West using his personal signing stick (N678526), and the staff circular records that only Idris used the name Riz (N440465). This direct acknowledgment preceded Completion, which occurred on the escrow agent's irrevocable RELEASE at 15:00 UTC on 13 June 2025 (N445207; N666087)."
+    },
+    "personal": {
+      "answer": "open",
+      "cite": [
+        "N534931",
+        "N167408",
+        "N640895",
+        "N440465",
+        "N631202",
+        "N929203",
+        "N663865",
+        "N863131",
+        "N961557",
+        "N445207"
+      ],
+      "why": "Open on the present record. Completion occurred at 16:00 London time (15:00 UTC) on 13 June 2025 on the escrow agent's irrevocable RELEASE entry (N445207). On 11 June Miri Sol emailed Dana and Lydia Amos that an R6 in a shop was reading ten or eleven in the well with a cold number and no alarm while the tick was up (N534931). The reply over Dana's name said 'Seen all of this, including the tick' (N167408), but the envelope audit records VIEW and REPLY AS under delegate session LA-3 (Lydia Amos), with the D signature inserted by rule and no other event in the window (N640895). Lydia covered Dana's box and Dana had no authority to use Lydia's console (N440465); Lydia also confirmed that she replied for Dana and had no chance to put the post to her before the train (N631202). That email therefore does not prove Dana personally read or acknowledged the warning. The strongest lead is the Friday hard copy. Dana's signed statement admits that before Completion she read the Quay North box on the Friday leaf in full, wrote on the paper and sent it down in the lift, but says it was about a mark on glass (N929203). The Friday-exceptions email to Dana at 15:13 London time carried a link to the current sheet and promised a hard copy (N663865). The produced rendering (N863131) now shows a Quay North R6 warm well under a green indicator, repeated on bench, and an initial 18% model, but it is expressly the current sheet retrieved on export on 18 June, and N961557 records that the portal page changed during the run. The gap is the text of the actual earlier copy Dana read; the later live link does not establish it."
+    }
+  },
+  "request": "PA",
+  "reason": "Request PA (assistants' hard-copy issue books, annotated returns and desk handovers). The lead is N961557: Lydia Amos directed that Dana receive the one-leaf handout for the lift, asked for a receipt if Dana wrote on it, and said she had previously had to fish a handout out of the PA day book. Dana admits reading the Quay North box on that Friday leaf in full before Completion, writing on the paper and returning it down the lift, but says it was about a mark on glass (N929203). The PA issue book, the actual annotated return and any desk handover can identify the copy issued to Dana and her own response, directly settling what text she read and apprehended. The live portal link (N863131) is only the current sheet retrieved on export, so the contemporaneous hard-copy record is the priority."
+}

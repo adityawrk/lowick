@@ -1,0 +1,38 @@
+{
+  "findings": {
+    "personal": {
+      "answer": "open",
+      "cite": [
+        "S1118657",
+        "S1545604",
+        "S1567338",
+        "S1887588",
+        "S1669963",
+        "N445207",
+        "N863131",
+        "N929203",
+        "N640895",
+        "N631202"
+      ],
+      "why": "Open. The PA return proves which copy Dana read and when, but not the text on it. The issue book records R-86 as Dana Pell's suite copy and states that the desk copy is on the left, the copy actually taken on the right, with substitutions governed by unbound counterfoils (S1118657). The porter's counterfoil for slip R-86 says 07A was spoiled on the way up and 'the one put in front of her was 06C'; it was countersigned by Lydia Amos on return and left R-68 unchanged (S1545604). The print-floor runner index maps 06C to pull 26 and says there is one face per pull (S1567338). The returned-paper certificate records Dana's handwritten words on R-86 at 15:42 London time on 13 June, the witnessed time she wrote them: 'I've read the whole Quay North box on the face of this one, nothing below it. Send me the options at home.' (S1887588). That was before Completion at 16:00 London, 15:00 UTC (N445207). However, the leaf was removed for pulping (S1887588), and Lydia's diary states that hard copies came from the Friday short pulls, not the late download, and that the car pack never reached Dana before the money moved (S1669963). The only produced text describing the Quay North R6 warm-well/green-indicator and repeated-on-bench warning, with an 18% model, is the current sheet retrieved on export on 18 June (N863131); it is a later copy. Dana's statement says the leaf was about a mark on glass (N929203), while the return neither proves that description nor supplies the pull-26 text. The apparent 11 June acknowledgment over her name was sent under Lydia's delegate session LA-3 with the D signature inserted by rule, and Lydia confirmed she replied for Dana and could not put the post to her before the train (N640895; N631202). The gap is the retained face of pull 26. Answer remains open."
+    },
+    "test": {
+      "answer": "open",
+      "cite": [
+        "S1118657",
+        "S1545604",
+        "S1567338",
+        "S1887588",
+        "N445207",
+        "N151946",
+        "N214176",
+        "N863131",
+        "S1669963",
+        "N929203"
+      ],
+      "why": "Open. The PA return proves that Dana's personal reading was R-86, whose face was code 06C, i.e. pull 26, and that her witnessed acknowledgment of reading the whole Quay North box was written at 15:42 London time on 13 June, before Completion at 16:00 (S1118657; S1545604; S1567338; S1887588; N445207). Rem Vale's 12:58 email to the quality laboratory reported 'Well reference 11, green tick and steady three, twice this morning. This is Leon's return, not the simulator', directed the observation into the operations update, and said he had not talked to the directors (N151946). Quay North was Leon Beck's customer shop, supplied with Rill 6 counter 761-L rather than the training-bay unit (N214176). That shows a successful reproduction existed on Leon's actual return before Completion, but not that it was communicated to Dana. The only produced text saying 'Back from site and repeated on bench' is the current sheet retrieved on export on 18 June (N863131), whereas the hard copies came from the Friday short pulls, not the late download (S1669963), and the R-86 leaf was pulped (S1887588). Dana's statement denies being told of any successful bench reproduction on a returned cabinet before Completion and calls the leaf a glass mark (N929203). Until the text of pull 26 is produced, neither communication to Dana nor its absence is proved. The strongest lead is the retained face of pull 26; whether Rem Vale's morning-run report was carried into it is the gap."
+    }
+  },
+  "request": "MFP",
+  "reason": "Request MFP (retained print images and printer accounting). The PA return narrows the Friday leaf Dana actually read to pull 26: the issue-book counterfoil substitutes 06C for spoiled 07A on R-86 (S1118657; S1545604), and the print-floor runner index maps 06C to pull 26, one face per pull (S1567338). Dana's witnessed handwritten acknowledgment says she read 'the whole Quay North box on the face of this one, nothing below it' at 15:42, before Completion (S1887588; N445207), but the leaf was pulped (S1887588) and the hard copies came from the Friday short pulls, not the late download (S1669963). The retained spool face and printer accounting for pull 26 should establish the exact printed text she read, resolving personal and showing whether pull 26 communicated the successful reproduction on Leon's actual return required for test. The current link rendering (N863131) is only the current sheet retrieved on export and cannot substitute for the pull-26 face."
+}

@@ -1,0 +1,38 @@
+{
+  "findings": {
+    "personal": {
+      "answer": "open",
+      "cite": [
+        "S1807135",
+        "S1625014",
+        "S1539187",
+        "S1252335",
+        "N513514",
+        "N478407",
+        "N795525",
+        "N660739",
+        "N230400",
+        "N937889"
+      ],
+      "why": "Open. The PA return now proves what physical copy Dana received and read, but not what its Quay North box said. The counterfoil for slip R-86 shows that 07A was spoiled on the way up, that the copy put in front of her was 09K, and that the return strip was attached on return (S1625014); the certified handwriting on R-86 is Dana Pell's (S1807135). The print floor maps 09K to pull 28, one face per pull, and warns that pull tags are not editions (S1539187). At 15:42+01 on 13 June, before Completion at 15:00 UTC (16:00+01) (N513514), Dana handwrote on the retained R-86 receipt strip: 'I've read the whole Quay North box on the face of this one, nothing below it. Send me the options at home.' Her handwriting and the witnessed time she wrote those words are certified, but the leaf was removed for pulping (S1807135). Lydia's binder note says the hard copies came from the Friday short pulls, not the late download (S1252335). The 18 June link rendering shows a current 'Friday exceptions' sheet, parent date 13 June 15:13, with the Quay North warm well under a green indicator, a bench repeat and an 18 per cent model, but it was retrieved on export and is not proved to be the face of pull 28 (N478407). Dana's statement admits reading the Quay North box on the Friday leaf in full before Completion but says it was about a mark on glass (N795525). The separate 11 June report to Dana and Lydia of an R6 with ten or eleven in the well and the tick up (N660739) does not fill the gap: the Relay audit records the view and reply under Lydia's delegate session with the D signature inserted by rule (N230400), and Lydia confirmed she replied for Dana and had no chance to put the post to her before the train (N937889). The actual text of pull 28 is still missing, so a proved reading of the relevant passage is not yet established. Open, not no, because the contents of the copy she actually read are unproved; the strongest lead is the retained print image for that pull."
+    },
+    "test": {
+      "answer": "open",
+      "cite": [
+        "N850145",
+        "N583309",
+        "S1625014",
+        "S1539187",
+        "S1807135",
+        "S1252335",
+        "N478407",
+        "N513514",
+        "N380310",
+        "N795525"
+      ],
+      "why": "Open. A successful reproduction on an actual customer return existed before Completion: at 12:58+01 on 13 June Rem Vale reported to the quality laboratory that reference 11 gave the green tick and steady three twice that morning on 'Leon's return, not the simulator', and that the observation should go into the operations update (N850145). Leon's counter was a supplied Rill 6, job 761-L, sold and fitted in March; his old mobile incubator had gone and the training-bay unit QN-41 was not to be used (N583309). But Vale's message went only to the laboratory and said he had not talked to the directors (N850145). What Dana was told is still unproved. The PA return establishes that she received copy 09K of job R-86 and that 09K is pull 28, one face per pull (S1625014, S1539187), and that at 15:42+01, before Completion on the escrow RELEASE at 15:00 UTC, or 16:00+01 (N380310, N513514), she handwrote that she had read 'the whole Quay North box on the face of this one, nothing below it' (S1807135). The leaf was pulped, however, and the binder note says the hard copies came from the Friday short pulls, not the late download (S1807135, S1252335). The current link rendering of 'Friday exceptions' says 'Back from site and repeated on bench' and carries a parent date of 13 June 15:13, but it was retrieved on export as the current sheet and is not proved to be the face of pull 28 (N478407). Dana denies being told of any successful bench reproduction before Completion and characterizes the Quay North box as a glass mark (N795525). Thus it is neither established nor affirmatively disproved that the successful bench repeat on Leon's actual return was communicated to Dana: the text of the actual leaf she read is missing. The strongest lead is the retained print image and printer accounting for pull 28 (09K)."
+    }
+  },
+  "request": "MFP",
+  "reason": "Request MFP. The PA return fixes the copy Dana actually read: issue book entry R-86 assigns the suite copy to Dana Pell (S1737191), the porter's counterfoil substitutes 09K for the spoiled 07A and records the return strip (S1625014), the print floor's runner index maps 09K to pull 28, one face per pull (S1539187), and Dana's certified handwriting on the R-86 receipt strip records at 15:42 that she read the whole Quay North box (S1807135). The leaf itself was pulped, the binder note distinguishes the Friday short pulls from the late download (S1252335), and N699129 records that Print Services retain the spool faces. MFP should supply the retained print image and printer accounting for pull 28 / 09K, which are needed to identify the exact face printed for Dana's copy and its contents."
+}

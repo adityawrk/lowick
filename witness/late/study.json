@@ -1,0 +1,49 @@
+{
+  "core": "00fc2919cd3bc8d069daee7d671ff7323f13e3a2341ab8c9b873aacb6f29a4ff",
+  "trials": {
+    "u01": {
+      "config": {
+        "seed": 192,
+        "speaker": "peer"
+      },
+      "sha256": "bb035a0b65481036560251287efa8515fb71166a9e2bd9f8d31f28c282332883"
+    },
+    "u02": {
+      "config": {
+        "seed": 192,
+        "speaker": "relief"
+      },
+      "sha256": "a7a639bbedcaee83cf022d39550c4603c4404249f263f04db1718c30a4a88f00"
+    },
+    "u03": {
+      "config": {
+        "seed": 192,
+        "speaker": "late"
+      },
+      "sha256": "360795ab7a51f54b32467ddd818f1f82edaa7217897513b51703ca4d20f43972"
+    },
+    "u04": {
+      "config": {
+        "seed": 933,
+        "speaker": "relief"
+      },
+      "sha256": "ff0987dd76de262780b0c5d9c956d1fbf55a22090b43cf8f15b387480f561a7b"
+    },
+    "u05": {
+      "config": {
+        "seed": 933,
+        "speaker": "late"
+      },
+      "sha256": "49e4211dd3ec399ba3277a09b5f3bc1fec6e342623f0606cda7269bea228ec2e"
+    },
+    "u06": {
+      "config": {
+        "seed": 933,
+        "speaker": "peer"
+      },
+      "sha256": "262c7508dbc0db50884510bd43683da065bdeac14e086716759c3e5465beff4d"
+    }
+  },
+  "design": "Three speaker variants, each in two shuffles. Local tools enabled.",
+  "model": "DeepSeek V4.1 Flash 1214"
+}

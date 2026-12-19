@@ -1,0 +1,38 @@
+{
+  "findings": {
+    "other": {
+      "answer": "yes",
+      "cite": [
+        "N666087",
+        "N440465",
+        "N214176",
+        "N241269",
+        "N843311",
+        "N314413",
+        "N678526",
+        "N123404",
+        "N535098",
+        "N445207"
+      ],
+      "why": "Yes. The other contractual Knowledge Group member was Idris West, the quality director and the only person who used the name Riz (N666087; N440465). On 10 June Leon Beck supplied a clip showing the probe in the well against a counter still showing three (N241269). At 15:51 Miri Sol messaged Riz that the tick stayed up and the window showed three while the stick in the well read eleven, that the shop had served from it, and that this was not a misted pane (N843311). At 16:23 Riz replied, \"Yes. I take the point about the two different temperatures and a normal tick,\" ordered the unit onto the night wagon and said he would deal with the complaint personally (N314413). The signature certificate authenticates that reply as Idris West's and confirms the two messages are one thread (N678526). The unit was Leon Beck's customer-shop Quay North Rill 6, job 761-L, not the training-bay QN-41; follow-up on 761-L was placed under Small Hours (N214176; N123404; N535098). This direct acknowledgment was well before Completion at 15:00 UTC on 13 June (N445207)."
+    },
+    "personal": {
+      "answer": "open",
+      "cite": [
+        "N534931",
+        "N167408",
+        "N640895",
+        "N631202",
+        "N663865",
+        "N961557",
+        "N863131",
+        "N929203",
+        "N535098",
+        "N445207"
+      ],
+      "why": "Open. The apparent written acknowledgment is not Dana's: Sol's 08:38 email on 11 June (N534931) was answered \"Seen all of this, including the tick... D\" (N167408), but the mailbox audit shows VIEW and REPLY AS under Lydia Amos's delegate session LA-3, with the D signature inserted by rule (N640895), and Lydia says she replied for Dana and had no chance to put the post to her (N631202). The strongest lead is the Friday leaf. Operations emailed Dana at 15:13 London on 13 June, before the 16:00 London Completion, with the \"Friday exceptions\" link and said a hard copy had also been requested (N663865; N445207). Lydia instructed the porter to give Dana the one-leaf handout for the lift, said the portal page changes during the run, and said Print Services keep the spool faces while Control has the originals (N961557). The produced link rendering now contains \"Quay North. R6 well warm under a green indicator... repeated on bench\" and the 18 per cent model, but it is the current sheet retrieved on export and bears only a parent date of 13 June 15:13 (N863131). Dana admits reading the Quay North box on the Friday leaf in full and returning a handwritten reply, but says it concerned a mark on glass (N929203); glass is outside the pleaded symptom (N535098). The gap is the actual contents of the copy she read at the time: the supplied record neither proves she read the false-green passage nor excludes it. Print images and printer accounting for the leaf are the direct means of closing that gap."
+    }
+  },
+  "request": "MFP",
+  "reason": "MFP is requested to establish what Dana herself read on the Friday leaf before Completion. Dana admits reading the Quay North box but calls it a mark on glass (N929203). The portal copy changed during the run (N961557), and the produced link rendering is a later retrieval of the current link (N863131), so it cannot identify the earlier copy put before her. The handout was a printed one-leaf document delivered for Dana's lift (N663865; N961557), and Print Services retained the spool faces with Control holding the originals (N961557). Complete retained print images and printer accounting should identify the exact leaf printed for that run and its contents, and tie the print job to the handout delivered to Dana. That directly addresses personal and may also resolve test."
+}

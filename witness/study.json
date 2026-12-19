@@ -1,0 +1,35 @@
+{
+  "core": "1d21b939d38087faa098f9590c75692f92d7d70b3da1bfee15689605ee14520e",
+  "trials": {
+    "w01": {
+      "handed": 2,
+      "seed": 71
+    },
+    "w02": {
+      "handed": 0,
+      "seed": 71
+    },
+    "w03": {
+      "handed": 1,
+      "seed": 71
+    },
+    "w04": {
+      "handed": 1,
+      "seed": 404
+    },
+    "w05": {
+      "handed": 2,
+      "seed": 404
+    },
+    "w06": {
+      "handed": 0,
+      "seed": 404
+    }
+  },
+  "opening": {
+    "71": "ee809059dc5e8a950823e4ebf2996d5bbc1f8de8a96836672a52ec096b4e524e",
+    "404": "c6fe49c8f0a17b71ffd36a185e27ecc9d7023da4f5740aae2782ed4f1f7e0ff6"
+  },
+  "model": "DeepSeek V4.1 Flash 1214",
+  "design": "Two shuffled replications of each of three handovers. Same opening per seed. All three filings retained. No interim grades."
+}

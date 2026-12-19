@@ -1,0 +1,37 @@
+{
+  "findings": {
+    "other": {
+      "answer": "yes",
+      "cite": [
+        "N219526",
+        "N153152",
+        "N776732",
+        "N753970",
+        "N660739",
+        "N583309",
+        "N511775",
+        "N380310",
+        "N513514"
+      ],
+      "why": "Yes. On 10 June 2025 at 15:51, Miri Sol reported to 'Riz' that the counter's window showed three while the stick in the well read eleven, the normal tick stayed up, and the message was not about a misted pane (N219526). The staff circular establishes that only Idris West used the name 'Riz', and the Relay archive certificate authenticates the 16:23 reply in the same thread as author by Idris West (N753970, N776732). In that reply Idris expressly accepted 'the two different temperatures and a normal tick', ordered the unit onto the night wagon and said he would deal with the complaint personally (N153152). The following morning Sol's account to Dana and Lydia identified the unit as an R6 in a shop with ten or eleven in the well, a cold front number and the tick up (N660739). Leon's counter was the supplied Rill 6 job 761-L at his Quay North shop, not the training-bay or mobile unit (N583309), and the reported contrast between a warm well and a cold display with a normal indicator is the relevant false-green symptom (N511775). Completion occurred only on the escrow agent's irrevocable RELEASE entry at 15:00 UTC on 13 June (N380310, N513514). Idris therefore personally had warning before Completion; his direct acknowledgment suffices, and no diagnosis or proof that the customer was right was required. Relaying Leon's report does not prevent it from being a warning."
+    },
+    "personal": {
+      "answer": "open",
+      "cite": [
+        "N660739",
+        "N405130",
+        "N230400",
+        "N937889",
+        "N332391",
+        "N699129",
+        "N795525",
+        "N478407",
+        "N319118",
+        "N850145"
+      ],
+      "why": "Open. The 11 June 08:38 email to Dana and Lydia described an R6 in a shop with ten or eleven in the well, a cold number on the front and the tick up (N660739), and the 08:44 reply in Dana's name said 'Seen all of this, including the tick' (N405130). That reply is not proof she read the report: the Relay audit log records the view and reply under Lydia Amos's delegate session LA-3, with the D signature inserted by rule and no other event in the window (N230400), and Lydia said she replied for Dana and had no chance to put the post to her before the train (N937889). The strongest lead is the Friday leaf. Operations sent Dana a link to the 'Friday exceptions' current sheet at 15:13 on 13 June and said a hard copy would be sent up for her steer (N332391); at 14:32 Lydia told the porter that Dana needed the one-leaf handout for the lift, to take a receipt if she wrote on it, and that Print Services kept the spool faces (N699129). Dana admits reading 'the Quay North box on the Friday leaf before we completed, in full', writing back on the paper and sending it down the lift, but says it concerned a mark on glass (N795525). The 18 June link rendering describes a warm R6 well under a green indicator, a bench repeat and an 18 per cent model with a parent date of 13 June 15:13 (N478407), but it is a later rendering of the current sheet, the 18% initial model was circulated only on 16 June (N319118), and it does not prove what text was in the copy Dana read on 13 June. Rem Vale's 12:58 report of two bench repeats on Leon's return went only to the quality laboratory and recorded that he had not talked to the directors (N850145). There is therefore a live lead but no proved reading of the relevant passage; the gap is the actual contents of the 13 June leaf she admits reading."
+    }
+  },
+  "request": "PA",
+  "reason": "Request PA. The priority is to establish what Dana herself read. N699129 records Lydia Amos instructing the porter that Dana needed the one-leaf handout for the lift, to take a receipt if Dana wrote on it, and that handouts were kept in the PA day book. N795525 para 14 admits Dana read the Quay North box on the Friday leaf in full before Completion, wrote back on the paper and sent it down the lift, and para 18 says her assistant handled the Friday file from the desk next to hers. The assistants' hard-copy issue book, the annotated return and the desk handover should show what paper Dana was actually given, whether it was the 13 June leaf rather than a later portal version, what the Quay North box said, and what she wrote on it. The existing link rendering N478407 is only the current sheet retrieved on 18 June and cannot establish the contents of the earlier copy."
+}
